@@ -1,5 +1,23 @@
 # @izumisy/kyrage
 
+## 1.7.0
+
+### Minor Changes
+
+- [#238](https://github.com/IzumiSy/kyrage/pull/238) [`146a174`](https://github.com/IzumiSy/kyrage/commit/146a1749177a2336284b0411a84efa26ad52d534) Thanks [@IzumiSy](https://github.com/IzumiSy)! - Add MySQL and MariaDB dialect support, including schema introspection, migration generation and execution, and container-backed development databases.
+
+### Patch Changes
+
+- [#242](https://github.com/IzumiSy/kyrage/pull/242) [`453595a`](https://github.com/IzumiSy/kyrage/commit/453595aea70b2e177037b45cb9af934fd12a0bba) Thanks [@dependabot](https://github.com/apps/dependabot)! - Dependencies updated
+
+  - Updated [@testcontainers/cockroachdb](https://www.npmjs.com/package/@testcontainers/cockroachdb) (^12.0.3 -> ^12.2.0)
+  - Updated [@testcontainers/mariadb](https://www.npmjs.com/package/@testcontainers/mariadb) (12.0.3 -> 12.2.0)
+  - Updated [@testcontainers/mysql](https://www.npmjs.com/package/@testcontainers/mysql) (12.0.3 -> 12.2.0)
+  - Updated [@testcontainers/postgresql](https://www.npmjs.com/package/@testcontainers/postgresql) (^12.0.3 -> ^12.2.0)
+  - Updated [testcontainers](https://www.npmjs.com/package/testcontainers) (^12.0.3 -> ^12.2.0)
+
+- [#247](https://github.com/IzumiSy/kyrage/pull/247) [`d777e70`](https://github.com/IzumiSy/kyrage/commit/d777e70f852b696cb4cd46578af6a91ca8c90e1d) Thanks [@dependabot](https://github.com/apps/dependabot)! - Updated [better-sqlite3](https://www.npmjs.com/package/better-sqlite3) (^12.11.1 -> ^13.2.0)
+
 ## 1.6.1
 
 ### Patch Changes
